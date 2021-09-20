@@ -1,6 +1,12 @@
   * [Accueil](https://github.com/ChloeConrad/JarvisEV3/wiki/Home)
   * [Cahier des Charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
     * [Introduction](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#1introduction)
+      * [Contexte](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contexte-)
+      * [Historique](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-historique-)
+    * [Description de la demande](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#2-description-de-la-demande)
+      *[Les objectifs](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-les-objectifs-)
+      *[Produit du projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-produit-du-projet-)
+      *[Les fonctions du produit](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-les-fonctions-du-produit-)
   * [Exemples Wiki] 
     * [Exemple Image](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-Image/_edit)
     * [Exemple Liens](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-URL/_edit)
