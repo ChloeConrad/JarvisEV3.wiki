@@ -5,13 +5,46 @@
 
 Ce cahier des charges rassemble les obligations, éléments nécessaires et principales contraintes pour réaliser notre projet.
 
-###a. Contexte :
+### a. Contexte :
 
 Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle qui est l'UE d'approfondissement en informatique au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet a pour but de familiariser les étudiants avec certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. 
 La finalité de cette UE est la mise en compétition des programmes embarqués dans un concours entre étudiants.
 
+### b. Historique : 
 
-###b.   Contraintes matérielles :**
+Cette compétition initialement créée par les professeurs Pellier et Janizsek Pour leurs étudiants de licence MIA à l’université Paris Descartes en 2011/2012 a persisté et évolué pour en arriver à cette édition 2021/2022 à L’UGA.
+Concernant les étudiants, il s’agit pour la majorité d’entre eux de leur premier contact avec des notions d’intelligence artificielle et de robotique. Le prérequis est une maîtrise de la programmation orientée objet en langage Java. 
+
+## 2. Description de la demande 
+
+### a. Les objectifs : 
+
+L’objectif de ce projet est de développer un programme embarqué, dans un robot standardisé, capable de trouver en autonomie des palets sur un terrain de jeu imposé et de les emporter dans sa zone d'en-but attribuée. Celui ci se devra de respecter un certain nombre de contraintes stipulé au sein du règlement du tournoi (cf. autres contraintes ci dessous). 
+
+### b. Produit du projet : 
+
+Ainsi, nous devons livrer le code source commenté du programme accompagné de différents livrables écrits :
+* Cahier des charges 
+* Plan de développement
+* Plan de tests 
+* Rapport final 
+
+La plateforme de rendu utilisée sera GitHub.
+
+### c. Les fonctions du produit : 
+
+Le produit devra pouvoir de manière autonome réaliser les fonctions suivantes tout gérant de possibles erreurs : 
+* Repérer un palet
+* récupérer un palet
+* le déposer dans le bon en-but
+* éviter toute forme de collision (mur, robot adverse)
+Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d’états de Jarvis (créer l’hyperlien)
+
+
+
+
+
+### b. Contraintes matérielles :**
  
 La forme du robot et ses composants nous sont imposés d’office. Nous devrons également prendre en main Git afin d’être plus performant dans notre travail, mais également de répondre aux exigences concernant le rendu des documents sur le wiki de notre Git.
 De plus, le programme conçu pour la compétition devra être embarqué sur le robot qui devra être autonome, et non contrôlé à distance.
