@@ -1,1 +1,4 @@
-Welcome to the ia2 wiki!
+```diff
++ Bienvenue sur le Wiki de Jarvis ! 
+```
+
