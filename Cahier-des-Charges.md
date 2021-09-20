@@ -11,7 +11,7 @@
      * [Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles)
      * [Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes)
 
-## 1.Introduction
+## 1. Introduction
 
 Ce cahier des charges rassemble les obligations, éléments nécessaires et principales contraintes pour réaliser notre projet.
 
