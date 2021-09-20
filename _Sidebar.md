@@ -5,8 +5,8 @@
     * [Contraintes]()
   * [Autre]()
   * [Exemples Wiki] 
-    * [Exemple Image] (https://github.com/ChloeConrad/JarvisEV3/wiki/Test-Image/_edit)
-    * [Exemple Liens] (https://github.com/ChloeConrad/JarvisEV3/wiki/Test-URL/_edit)
+    * [Exemple Image](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-Image/_edit)
+    * [Exemple Liens](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-URL/_edit)
 
 
 
