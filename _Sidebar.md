@@ -1,5 +1,5 @@
   * [Accueil](https://github.com/ChloeConrad/JarvisEV3/wiki/Home)
-  * [Cahier des Charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)$
+  * [Cahier des Charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
     * [Introduction]()
     * [Description de la demande]()
     * [Contraintes]()
