@@ -40,12 +40,31 @@ Le produit devra pouvoir de manière autonome réaliser les fonctions suivantes 
 * éviter toute forme de collision (mur, robot adverse)
 Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d’états de Jarvis (créer l’hyperlien)
 
+## 3. Contraintes 
 
+# a. Contraintes de délais : 
 
+En plus de la stratégie à établir et coder avant le tournoi, plusieurs documents sont à rendre sur le Wiki de notre GitHub aux dates indiquées ci-dessous :
+Semaine 3 : Cahier des charges
+Semaine 5 : plan de développement
+Semaine 10 : plan de tests
+Semaine 11 : Code source et documentation interne
+Semaine 12 : rapport final
+La compétition aura quant à elle lieu la dernière séance, avec possibilité de décaler cette dernière d’une semaine afin de peaufiner notre code.
 
+# b. Contraintes matérielles : 
 
-### b. Contraintes matérielles :**
- 
 La forme du robot et ses composants nous sont imposés d’office. Nous devrons également prendre en main Git afin d’être plus performant dans notre travail, mais également de répondre aux exigences concernant le rendu des documents sur le wiki de notre Git.
 De plus, le programme conçu pour la compétition devra être embarqué sur le robot qui devra être autonome, et non contrôlé à distance.
-Il faudra aussi nous documenter suffisamment pour prendre en main les différentes fonctions du robot, afin de maximiser son potentiel. 
+
+# c. Autres contraintes : 
+
+De plus, ce projet devra être réalisé en groupe de 4 à 6 étudiants. De ce fait, une méthodologie de gestion de projet devra être mise en place.
+La stratégie de notre robot devra prendre en compte les contraintes stipulées dans le règlement du tournoi que vous trouverez ici : (hyperlien vers la page règlement du tournoi)
+Les documents demandés seront soumis à certaines contraintes de formes et de contenus.
+
+
+
+
+
+
