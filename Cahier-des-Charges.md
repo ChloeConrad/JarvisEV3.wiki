@@ -52,7 +52,7 @@ Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d
 
 ## 3. Contraintes 
 
-# a. Contraintes de délais : 
+### a. Contraintes de délais : 
 
 En plus de la stratégie à établir et coder avant le tournoi, plusieurs documents sont à rendre sur le Wiki de notre GitHub aux dates indiquées ci-dessous :
 Semaine 3 : Cahier des charges
@@ -62,12 +62,12 @@ Semaine 11 : Code source et documentation interne
 Semaine 12 : rapport final
 La compétition aura quant à elle lieu la dernière séance, avec possibilité de décaler cette dernière d’une semaine afin de peaufiner notre code.
 
-# b. Contraintes matérielles : 
+### b. Contraintes matérielles : 
 
 La forme du robot et ses composants nous sont imposés d’office. Nous devrons également prendre en main Git afin d’être plus performant dans notre travail, mais également de répondre aux exigences concernant le rendu des documents sur le wiki de notre Git.
 De plus, le programme conçu pour la compétition devra être embarqué sur le robot qui devra être autonome, et non contrôlé à distance.
 
-# c. Autres contraintes : 
+### c. Autres contraintes : 
 
 De plus, ce projet devra être réalisé en groupe de 4 à 6 étudiants. De ce fait, une méthodologie de gestion de projet devra être mise en place.
 La stratégie de notre robot devra prendre en compte les contraintes stipulées dans le règlement du tournoi que vous trouverez ici : (hyperlien vers la page règlement du tournoi)
