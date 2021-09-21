@@ -3,7 +3,7 @@
 
 ## Légende :
 
-**Les transitions :**
+### **Les transitions :**
 * a : méthode automatique pour marquer le premier en fonction de la position de départ des deux robots
 * b : méthode automatique pour marquer le second en fonction de la position de départ des deux robots
 * c : Méthode renvoyant vers l’état recherche du palet le plus proche 
@@ -12,7 +12,7 @@
 * e :  Attraper le palet repéré
 * f :  Méthode pour aller marquer un but 
 
-**Les états:**
+### **Les états:**
 * Départ : Jarvis est sur la ligne de départ, connaît sa position et celle de son adversaire.
 * 1er but : Jarvis a marqué son premier but et se trouve sur la ligne d’en-but : il connaît sa position.
 * 2e but :  Jarvis a marqué son deuxième but et se trouve sur la ligne d’en-but : il connaît sa position.
@@ -26,13 +26,13 @@
 
 ## Liste détaillée des fonctionnalités(1ere version)
 
-** Gestion des erreurs :**
+### ** Gestion des erreurs :**
 * Dépassement de la distance prévue
 * erreur positionnelle/déviation
 * collision
 
 
-**IA :**
+### **IA :**
 _Avoir conscience de son environnement _
 > * Connaître la taille du terrain
 > *Connaître la position de départ de l’adversaire
@@ -57,7 +57,7 @@ _Premier palet :_ comportement déterministe
 
 
 
-**Déplacement**
+### **Déplacement**
 * Tourner (degré) 
 * Avancer droit 
 * D’une certaine distance
@@ -70,7 +70,7 @@ _Premier palet :_ comportement déterministe
 
 
 
-**Repérage :**
+### **Repérage :**
 * Déterminer la position actuelle
 * Déterminer la direction de la cage adverse (comme le prof disait de tourner à 90 face à un mur pour trouver le mur a coté de nous etc)
 * Trouver l’objet le plus proche
@@ -81,7 +81,7 @@ _Premier palet :_ comportement déterministe
 
 
 
-**Recherche :**
+### **Recherche :**
 * Utilisation des lignes
 * Reconnaissance couleur
 * Cartographie du terrain
