@@ -1,13 +1,13 @@
 # Sommaire
-* [Légende](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#l%C3%A9gende-)
-  * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#les-transitions-)
-  * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#les-%C3%A9tats)
-* [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s1ere-version)
-  * [Gestion des erreurs](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#gestion-des-erreurs-)
-  * [IA](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#ia-)
-  * [Déplacement](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#d%C3%A9placement)
-  * [Repérage](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#rep%C3%A9rage-)
-  * [Recherche](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#recherche-)
+* [Légende](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#l%C3%A9gende-)
+  * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-transitions-)
+  * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-%C3%A9tats)
+* [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s1ere-version)
+  * [Gestion des erreurs](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
+  * [IA](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#ia-)
+  * [Déplacement](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#d%C3%A9placement-)
+  * [Repérage](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#rep%C3%A9rage-)
+  * [Recherche](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#recherche-)
 
 
 <img src="https://i.ibb.co/5WWBVZk/unknown.png" width="800">
