@@ -66,7 +66,7 @@ _Reconnaître un palet_
 
 _Premier palet :_ comportement déterministe
 
-### **Déplacement**
+### **Déplacement :**
 * Tourner (degré) 
 * Avancer droit 
 * D’une certaine distance
