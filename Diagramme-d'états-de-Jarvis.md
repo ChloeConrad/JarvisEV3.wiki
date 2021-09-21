@@ -1,3 +1,14 @@
+# Sommaire
+* [Légende](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#l%C3%A9gende-)
+  * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#les-transitions-)
+  * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#les-%C3%A9tats)
+* [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s1ere-version)
+  * [Gestion des erreurs](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#gestion-des-erreurs-)
+  * [IA](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#ia-)
+  * [Déplacement](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#d%C3%A9placement)
+  * [Repérage](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#rep%C3%A9rage-)
+  * [Recherche](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/_edit#recherche-)
+
 
 <img src="https://i.ibb.co/5WWBVZk/unknown.png" width="800">
 
@@ -26,7 +37,7 @@
 
 ## Liste détaillée des fonctionnalités(1ere version)
 
-### ** Gestion des erreurs :**
+### **Gestion des erreurs :**
 * Dépassement de la distance prévue
 * erreur positionnelle/déviation
 * collision
@@ -55,8 +66,6 @@ _Reconnaître un palet_
 
 _Premier palet :_ comportement déterministe
 
-
-
 ### **Déplacement**
 * Tourner (degré) 
 * Avancer droit 
@@ -68,18 +77,10 @@ _Premier palet :_ comportement déterministe
 * Fermer pour prendre un palet
 * Ouvrir le reste du temps
 
-
-
 ### **Repérage :**
 * Déterminer la position actuelle
 * Déterminer la direction de la cage adverse (comme le prof disait de tourner à 90 face à un mur pour trouver le mur a coté de nous etc)
 * Trouver l’objet le plus proche
-
-
-
-
-
-
 
 ### **Recherche :**
 * Utilisation des lignes
@@ -87,4 +88,3 @@ _Premier palet :_ comportement déterministe
 * Cartographie du terrain
 * Stratégies
 * Multithreading/processus simultané 
-
