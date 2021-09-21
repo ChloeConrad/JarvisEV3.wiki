@@ -11,9 +11,6 @@
       * [Contraintes de délais](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contraintes-de-d%C3%A9lais-)
       * [Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles-)
       * [Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes-)
-  * [Exemples Wiki] 
-    * [Exemple Image](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-Image/_edit)
-    * [Exemple Liens](https://github.com/ChloeConrad/JarvisEV3/wiki/Test-URL/_edit)
 
 
 
