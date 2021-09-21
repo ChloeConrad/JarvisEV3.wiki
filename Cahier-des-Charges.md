@@ -1,15 +1,15 @@
 # Sommaire
-* [Introduction](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#1introduction)
-      * [Contexte](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contexte-)
-      * [Historique](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-historique-)
-    * [Description de la demande](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#2-description-de-la-demande)
-      * [Les objectifs](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-les-objectifs)
-      * [Produit du projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-produit-du-projet)
-      * [Les fonctions du produit](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-les-fonctions-du-produit)
-    * [Contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#3-contraintes)
-     * [Contraintes de délais](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contraintes-de-d%C3%A9lais)
-     * [Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles)
-     * [Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes)
+* [1. Introduction](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#1introduction)
+  * [a. Contexte](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contexte-)
+  * [b. Historique](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-historique-)
+* [2. Description de la demande](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#2-description-de-la-demande)
+  * [a. Les objectifs](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-les-objectifs-)
+  * [b. Produit du projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-produit-du-projet-)
+  * [c. Les fonctions du produit](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-les-fonctions-du-produit-)
+* [3. Contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#3-contraintes)
+  * [a. Contraintes de délais](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contraintes-de-d%C3%A9lais-)
+  * [b. Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles-)
+  * [c. Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes-)
 
 ## 1. Introduction
 
@@ -17,12 +17,12 @@ Ce cahier des charges rassemble les obligations, éléments nécessaires et prin
 
 ### a. Contexte :
 
-Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle qui est l'UE d'approfondissement en informatique au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet a pour but de familiariser les étudiants avec certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. 
+Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle qui est l'UE d'approfondissement en informatique au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet vise à familiariser les étudiants à certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. 
 La finalité de cette UE est la mise en compétition des programmes embarqués dans un concours entre étudiants.
 
 ### b. Historique : 
 
-Cette compétition initialement créée par les professeurs Pellier et Janizsek Pour leurs étudiants de licence MIA à l’université Paris Descartes en 2011/2012 a persisté et évolué pour en arriver à cette édition 2021/2022 à L’UGA.
+Cette compétition initialement créée par les professeurs Pellier et Janizsek pour leurs étudiants de licence MIA à l’université Paris Descartes en 2011/2012 a persisté et évolué pour en arriver à cette édition 2021/2022 à L’UGA.
 Concernant les étudiants, il s’agit pour la majorité d’entre eux de leur premier contact avec des notions d’intelligence artificielle et de robotique. Le prérequis est une maîtrise de la programmation orientée objet en langage Java. 
 
 ## 2. Description de la demande 
@@ -34,32 +34,33 @@ L’objectif de ce projet est de développer un programme embarqué, dans un rob
 ### b. Produit du projet : 
 
 Ainsi, nous devons livrer le code source commenté du programme accompagné de différents livrables écrits :
-* Cahier des charges 
-* Plan de développement
-* Plan de tests 
-* Rapport final 
+> * [Cahier des charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
+> * Plan de développement
+> * Plan de tests 
+> * Rapport final 
 
 La plateforme de rendu utilisée sera GitHub.
 
 ### c. Les fonctions du produit : 
 
 Le produit devra pouvoir de manière autonome réaliser les fonctions suivantes tout gérant de possibles erreurs : 
-* Repérer un palet
-* récupérer un palet
-* le déposer dans le bon en-but
-* éviter toute forme de collision (mur, robot adverse)
-Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d’états de Jarvis (créer l’hyperlien)
+> * Repérer un palet
+> * récupérer un palet
+> * le déposer dans le bon en-but
+> * éviter toute forme de collision (mur, robot adverse)
+Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d’états de [Jarvis](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
 
 ## 3. Contraintes 
 
 ### a. Contraintes de délais : 
 
 En plus de la stratégie à établir et coder avant le tournoi, plusieurs documents sont à rendre sur le Wiki de notre GitHub aux dates indiquées ci-dessous :
-Semaine 3 : Cahier des charges
-Semaine 5 : plan de développement
-Semaine 10 : plan de tests
-Semaine 11 : Code source et documentation interne
-Semaine 12 : rapport final
+> * Semaine 3 : Cahier des charges
+> * Semaine 5 : plan de développement
+> * Semaine 10 : plan de tests
+> * Semaine 11 : Code source et documentation interne
+> * Semaine 12 : rapport final
+
 La compétition aura quant à elle lieu la dernière séance, avec possibilité de décaler cette dernière d’une semaine afin de peaufiner notre code.
 
 ### b. Contraintes matérielles : 
