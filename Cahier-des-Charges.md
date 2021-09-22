@@ -10,6 +10,10 @@
   * [a. Contraintes de délais](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contraintes-de-d%C3%A9lais-)
   * [b. Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles-)
   * [c. Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes-)
+* [4. Déroulement du projet](
+  * [a. Planification](
+  * [b. Ressources](
+  * [c. Organisation](
 
 ## 1. Introduction
 
@@ -73,6 +77,14 @@ De plus, le programme conçu pour la compétition devra être embarqué sur le r
 De plus, ce projet devra être réalisé en groupe de 4 à 6 étudiants. De ce fait, une méthodologie de gestion de projet devra être mise en place.
 La stratégie de notre robot devra prendre en compte les contraintes stipulées dans le règlement du tournoi que vous trouverez ici : (hyperlien vers la page règlement du tournoi)
 Les documents demandés seront soumis à certaines contraintes de formes et de contenus.
+
+## 4. Déroulement du projet
+
+### a. Planification
+
+### b. Ressources
+
+### c. Organisation
 
 
 
