@@ -10,10 +10,10 @@
   * [a. Contraintes de délais](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-contraintes-de-d%C3%A9lais-)
   * [b. Contraintes matérielles](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-contraintes-mat%C3%A9rielles-)
   * [c. Autres contraintes](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-autres-contraintes-)
-* [4. Déroulement du projet](
-  * [a. Planification](
-  * [b. Ressources](
-  * [c. Organisation](
+* [4. Déroulement du projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#4-d%C3%A9roulement-du-projet)
+  * [a. Planification](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#a-planification)
+  * [b. Ressources](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#b-ressources)
+  * [c. Organisation](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges#c-organisation)
 
 ## 1. Introduction
 
@@ -33,7 +33,7 @@ Concernant les étudiants, il s’agit pour la majorité d’entre eux de leur p
 
 ### a. Les objectifs : 
 
-L’objectif de ce projet est de développer un programme embarqué, dans un robot standardisé, capable de trouver en autonomie des palets sur un terrain de jeu imposé et de les emporter dans sa zone d'en-but attribuée. Celui ci se devra de respecter un certain nombre de contraintes stipulé au sein du règlement du tournoi (cf. autres contraintes ci dessous). 
+L’objectif de ce projet est de développer un programme embarqué, dans un robot standardisé, capable de trouver en autonomie des palets sur un terrain de jeu imposé et de les emporter dans sa zone d'en-but attribuée. Celui ci se devra de respecter un certain nombre de contraintes stipulé au sein du règlement du tournoi (cf. autres contraintes ci-dessous). 
 
 ### b. Produit du projet : 
 
