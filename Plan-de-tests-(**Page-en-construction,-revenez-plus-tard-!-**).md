@@ -1,5 +1,3 @@
-Page en construction, revenez plus tard ! 
-
 # Sommaire
 * [1. Présentation de tests](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#1-pr%C3%A9sentation-de-tests)
 * [2. Description  des tests d'intégration](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#1-pr%C3%A9sentation-de-tests)
