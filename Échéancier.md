@@ -1,5 +1,6 @@
 # Sommaire 
-* [Première Version](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier/image-de-l%C3%A9ch%C3%A9ancier-premier-jet)
+* [Première Version](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier#image-de-l%C3%A9ch%C3%A9ancier-premier-jet)
+
 
 ### Image de l'échéancier (premier jet)
 
