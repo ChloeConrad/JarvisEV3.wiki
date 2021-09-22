@@ -82,10 +82,38 @@ Les documents demandés seront soumis à certaines contraintes de formes et de c
 
 ### a. Planification
 
+Le projet a commencé le lundi 6 septembre et doit être terminé 11 semaines plus tard pour la compétition. Vous trouverez le détail du plan de développement sur la page de l’échéancier.(lien hyperlien)
+
 ### b. Ressources
+
+Les quatre étudiants en charge du développement du projet auront à leur disposition des cours d’introduction à l'intelligence artificielle dispensés par Damien Pellier. Ils ont également accès aux locaux du FabLab sur réservation en plus des quatre heures mandataires hebdomadaires. De plus, ils ont également la possibilité de faire des recherches à la bibliothèque universitaire ou sur internet afin de parfaire leurs connaissances. 
+
+En termes de matériel, les étudiants disposent d’un robot LEGO© Mindstorms EV3. Ce robot est déjà monté, et la façon dont il a été assemblé ne peut pas être modifiée (les éléments mécaniques sont deux roues et une pince). Il a été créé à partir du MINDSTORMS EV3 Core Set (45544).
+
+> * Le robot préassemblé est composé de ces éléments  :
+> * un capteur tactile, sans mesure d’intensité de pression
+> * un capteur à ultrasons, avec une portée théorique de 2,5m
+> * un capteur de couleurs et de lumières, différenciant 8 couleurs
+> * Deux moteurs faisant tourner les deux roues 
+> * Un petit moteur permettant d’ouvrir et fermer la pince.
+
+Tous ces éléments sont mis en relation à l’aide d’une brique programmable de dimensions  112 × 72 × 40 mm. Elle est équipée de :
+
+> * un microprocesseur 32 bits ARM7 d’ATMEL, 
+> * une fonction bluetooth, 
+> * un port usb 2.0, dans lequel est branché une clef wifi,
+> * 4 ports pour les capteurs, nommés 1-4,
+> * 3 ports pour les moteurs, A,B,C,
+> * un écran à cristaux liquides 100 × 64 pixels,
+> * un haut-parleur
+et est alimentée par une batterie rechargeable de 9V.
+
+Une documentation complète est disponible [ici](https://web.suffieldacademy.org/cs/lejos_ev3_api/), expliquant quelles librairies utiliser afin de programmer ce robot. Des ressources liées à la programmation java en général sont disponibles en ligne. 
+
 
 ### c. Organisation
 
+Les quatres étudiants en charge sont Cheriti Yazid, Conrad Chloé, Pavlov Matvei et Szabo Rebecca. Ils sont supervisés par Damien Pellier.
 
 
 
