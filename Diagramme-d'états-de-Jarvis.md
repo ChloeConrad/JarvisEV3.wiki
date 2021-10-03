@@ -3,12 +3,12 @@
   * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-transitions-)
   * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-%C3%A9tats)
 * [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s1ere-version)
-  * [Gestion des erreurs](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
-  * [IA](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#ia-)
-  * [Déplacement](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#d%C3%A9placement-)
-  * [Repérage](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#rep%C3%A9rage-)
-  * [Recherche](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#recherche-)
-
+  * [Fonctionnalités de bas niveau :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
+    * [Fonctions relatives aux déplacements]()
+    * [Fonctions relatives à la pince]()
+    * [Fonctions relatives à la pince]()
+  * [Fonctionnalités de haut niveau](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#ia-)
+  * [Gestion des erreurs :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#d%C3%A9placement-)
 
 <img src="https://i.ibb.co/5WWBVZk/unknown.png" width="800">
 
@@ -35,56 +35,35 @@
 * But : Jarvis vient de marquer un but différent des deux premiers buts. Il connaît sa position sur le terrain.
 
 
-## Liste détaillée des fonctionnalités(1ere version)
+## Liste détaillée des fonctionnalités
 
-### **Gestion des erreurs :**
-* Dépassement de la distance prévue
-* erreur positionnelle/déviation
-* collision
+### Fonctionnalités de bas niveau : 
+
+#### _**Fonctions relatives aux déplacements :**_
+> * Avancer droit sur une certaine distance donnée
+> * Avancer droit jusqu’à l’activation de son capteur sensoriel ou jusqu’à la détection d’un mur par son capteur ultrason
+> * Avancer suivant une trajectoire courbée
+> * Pivoter d’un certain angle donné
+
+#### _**Fonctions relatives aux capteurs :**_
+> * Récupérer les différentes informations données par ses capteurs
+> * Récupérer les différentes informations données par les boutons de la brique
+
+#### _**Fonctions relatives à la pince :**_
+> * Ouvrir la pinice
+> * Fermer la pince
+
+### Fonctionnalités de haut niveau (combinaison de fonctionnalités de bas niveau) : 
+> * Marquer le premier et le deuxième but de façon automatique. La stratégie utilisée pour marquer ces buts changera en fonction de la position de départ de Jarvis ainsi que la position du robot adverse.
+> * Savoir se repérer sur le terrain en déterminant la position des quatre murs 
+> * Savoir déterminer la nature (mur, palet ou adversaire) d’un objet détecté par le capteur ultrason
+> * Si Jarvis repère un palet, pouvoir aller le récupérer et l’emmener dans le bon en-but 
+> * Fermer la pince lorsque Jarvis récupère un palet
+> * Éviter toutes sortes de collision avec un mur, l’adversaire ou un palet non détecté au préalable 
+
+### Gestion des erreurs : 
+> * Si désorientation sur le terrain, pouvoir se repérer une nouvelle fois.
+> * Si perte d’un palet qui était censé avoir été récupéré ou repéré, être capable de le retrouver, d’aller le chercher et de l’emmener dans l’en-but.
+> * Si blocage de Jarvis suite à une collision, être capable de se débloquer et de se repérer à nouveau sur le terrain.
 
 
-### **IA :**
-_Avoir conscience de son environnement _
-> * Connaître la taille du terrain
-> *Connaître la position de départ de l’adversaire
-> * Connaître sa propre position de départ
-> * Avoir une estimation des palets restants
-> * Se souvenir des palets déjà pris 
-
-_Avoir conscience de sa position_
-> * Connaître sa position de départ
-> * La mettre à jour en permanence avec déplacement 
-> * Vérifier sa position par rapport à des repères fixe(mur lignes de couleurs)
-
-_Être autonome_
-> * Calculer sa stratégie optimale de déplacement
-> * Avoir un historique de ce qui a déjà été fait
- 
-_Reconnaître un palet_
-* Utiliser les données du capteur “toucher”
-* Différencier un autre robot
-
-_Premier palet :_ comportement déterministe
-
-### **Déplacement :**
-* Tourner (degré) 
-* Avancer droit 
-* D’une certaine distance
-* Reculer
-* S'arrêter à une certaine distance d’un objet
-* S'arrêter à une certaine du robot adverse
-* Gestion de la pince
-* Fermer pour prendre un palet
-* Ouvrir le reste du temps
-
-### **Repérage :**
-* Déterminer la position actuelle
-* Déterminer la direction de la cage adverse (comme le prof disait de tourner à 90 face à un mur pour trouver le mur a coté de nous etc)
-* Trouver l’objet le plus proche
-
-### **Recherche :**
-* Utilisation des lignes
-* Reconnaissance couleur
-* Cartographie du terrain
-* Stratégies
-* Multithreading/processus simultané 
