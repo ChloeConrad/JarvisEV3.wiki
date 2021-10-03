@@ -2,13 +2,13 @@
 * [Légende](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#l%C3%A9gende-)
   * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-transitions-)
   * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-%C3%A9tats)
-* [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s1ere-version)
-  * [Fonctionnalités de bas niveau :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
-    * [Fonctions relatives aux déplacements]()
-    * [Fonctions relatives à la pince]()
-    * [Fonctions relatives à la pince]()
-  * [Fonctionnalités de haut niveau](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#ia-)
-  * [Gestion des erreurs :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#d%C3%A9placement-)
+* [Liste détaillée des fonctionnalités](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#liste-d%C3%A9taill%C3%A9e-des-fonctionnalit%C3%A9s)
+  * [Fonctionnalités de bas niveau :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctionnalit%C3%A9s-de-bas-niveau-)
+    * [Fonctions relatives aux déplacements](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctions-relatives-aux-d%C3%A9placements-)
+    * [Fonctions relatives aux capteurs](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctions-relatives-aux-capteurs-)
+    * [Fonctions relatives à la pince](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctions-relatives-%C3%A0-la-pince-)
+  * [Fonctionnalités de haut niveau](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctionnalit%C3%A9s-de-haut-niveau-combinaison-de-fonctionnalit%C3%A9s-de-bas-niveau-)
+  * [Gestion des erreurs :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
 
 <img src="https://i.ibb.co/5WWBVZk/unknown.png" width="800">
 
