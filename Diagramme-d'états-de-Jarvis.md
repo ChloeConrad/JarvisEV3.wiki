@@ -50,12 +50,12 @@
 > * Récupérer les différentes informations données par les boutons de la brique
 
 #### _**Fonctions relatives à la pince :**_
-> * Ouvrir la pinice
+> * Ouvrir la pince
 > * Fermer la pince
 
 ### Fonctionnalités de haut niveau (combinaison de fonctionnalités de bas niveau) : 
 > * Marquer le premier et le deuxième but de façon automatique. La stratégie utilisée pour marquer ces buts changera en fonction de la position de départ de Jarvis ainsi que la position du robot adverse.
-> * Savoir se repérer sur le terrain en déterminant la position des quatre murs 
+> * Savoir se repérer sur le terrain en déterminant la position des quatre murs et en utilisant les données de la boussole 
 > * Savoir déterminer la nature (mur, palet ou adversaire) d’un objet détecté par le capteur ultrason
 > * Si Jarvis repère un palet, pouvoir aller le récupérer et l’emmener dans le bon en-but 
 > * Fermer la pince lorsque Jarvis récupère un palet
