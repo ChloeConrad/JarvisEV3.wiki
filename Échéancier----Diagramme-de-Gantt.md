@@ -6,3 +6,7 @@
 
 <img src="https://i.ibb.co/xMP1ftz/Echeancier.png" width="500">
 
+### Image du Diagramme de Gantt
+
+<img src="https://i.ibb.co/KN5wrwY/Gantt-Diagramme.jpg" width="800">
+
