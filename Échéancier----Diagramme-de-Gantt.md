@@ -1,5 +1,4 @@
-# Sommaire 
-* [Première Version](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier#image-de-l%C3%A9ch%C3%A9ancier-premier-jet)
+Cette page contient notre échéancier et notre diagramme de Gantt pour l'ensemble du projet. 
 
 
 ### Image de l'échéancier (premier jet)
