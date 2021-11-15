@@ -4,7 +4,7 @@
   * [b. Documents de référence]()
 * [2. Tests Fonctionnels]()
   * [a. Sensors]()
-  * [b. Se déplacer]()
+  * [b. Se déplacer (+ s'arrêter en cas d'obstacle)]()
   * [c. Tourner angler]()
   * [d. Ouvrir/Fermer pinces]()
   * [e. Repérer palet]()
@@ -38,10 +38,10 @@ Tous les documents ayant servi à l'élaboration de ce plan de test, ainsi qu'à
 
 ### c. Liste des tests
 
-> * Se déplacer
+> * Sensors
+> * Se déplacer (+ s'arrêter en cas d'obstacle)
 > * Tourner angle
 > * Ouvrir/Fermer pinces
-> * Sensors
 > * Repérer Palet
 > * Reconnaître Adversaire
 > * Repérer Cassure (mur)
@@ -53,23 +53,44 @@ Tous les documents ayant servi à l'élaboration de ce plan de test, ainsi qu'à
 
 Cette partie décrit les scénarios (et enchaînements) permettant de répondre aux contraintes de projet, notamment lié à la phase d'homologation le jour du concours. 
 
+
+
 ### a. Sensors
 
 * **Identification**
 
+Sensors
 
 * **Description**
 
+Test des différents sensors du robot, lui permettant de récupérer des informations sur son environnement.
+
+3 seront majoritairement utilisé dans notre programme : 
+
+> * Color Sensor
+> * Touch Sensor
+> * Ultra Sonic Sensor 
+
+Le robot sera testé directement en condition de match, c'est-à-dire dans l'arène du tournoi.
+Pour tester le capteur couleur, il suffira de déplacer le robot au-dessus des lignes de couleur tracé sur le terrain. 
+Le capteur Ultra Sonic sera quant à lui tester en mesurant des distances (nécessite un mètre afin de pouvoir valider les observations du robot).
+Le Touch Sensor sera tout simplement déclenché manuellement. 
 
 * **Contraintes**
 
+Les capteurs dépendent grandement de la variabilité propre au robot. Il est donc nécessaire de prendre en compte leurs branchements (ports).
 
 * **Dépendances**
 
+Aucun test n'est à mener avant ceux effectué sur les sensors.
 
 * **Procédure de test**
 
-### b. Se déplacer 
+Les tests consisteront à présenter différents éléments au robot (couleur, obstacle, pression) et à comparer ses observations (couleur, distance, pression détectée) aux réponses attendues.
+
+***
+
+### b. Se déplacer (+ s'arrêter en cas d'obstacle)
 
 * **Identification**
 
@@ -83,46 +104,68 @@ On observera le comportement du robot lors de l'exécution du programme et sa ca
 
 * **Contraintes**
 
-Le match se passant dans une arène (= murs), le robot doit être capable de s'arrêter en cas d'obstacle. 
+Le match se passant dans une arène (= murs) et avec un adversaire dont il est difficile de prévoir les mouvements, le robot doit être capable de s'arrêter en cas d'obstacle. 
 
 * **Dépendances**
 
-Il n'y a aucun test à mener préalablement 
+Afin de détecter la distance à laquelle s'arrêter, nous avons besoin que le Ultra Sonic Sensor soit opérationnel (test Sensor).
 
 * **Procédure de test**
+
+Le robot est placé dans l'arène et une distance lui est donné. S'il arrive à la parcourir et à s'arrêter sans problème détecté, l'opération est réitérée en plaçant cette fois ci un obstacle devant lui. Cette fois, le robot doit être capable d'avancer jusqu'à se trouver à une distance raisonnable de l'obstacle et s'arrêter avant de le percuter. 
+
+***
 
 ### c. Tourner angle 
 
 * **Identification**
 
+Tourner angle 
 
 * **Description**
 
+Permet de vérifier que le robot est capable de pivoter d'un angle donné.
+Le robot est mis en condition dans l'arène prévue pour la compétition.
+On observera la capacité du robot à effectuer une rotation à partir d'un chiffre (degré) donné. 
 
 * **Contraintes**
 
+Aucune contrainte n'a été relevé lors de ce test.
 
 * **Dépendances**
 
+Aucun test n'est nécessaire avant de procéder à celui-là. 
 
 * **Procédure de test**
+
+Le robot est placé dans l'arène prévue pour la compétition, et on lui donne un degré duquel il est censé pivoter (180° la plupart du temps, afin d'être capable de mesurer s'il est parvenu à effectuer un demi-tour). 
+
+***
 
 ### d. Ouvrir/Fermer Pinces
 
 * **Identification**
 
+Ouvrir/Fermer Pinces
 
 * **Description**
 
+Permet de tester que le robot est capable d'ouvrir et ferme ses pinces quand demander et/ou nécessaire.
+Le robot est mis en condition dans l'arène prévue pour la compétition.
 
 * **Contraintes**
 
+La capacité d'ouverture des pinces du robot est à prendre en compte. Une attention particulière est nécessité afin d'éviter de casser les pinces en les fermant/ouvrant trop fort.
 
 * **Dépendances**
 
+Le test des sensors est nécessaire avant celui-ci, dans l'optique où le Touch Sensor peut être utilisé afin de déclencher la fermeture des pinces.
 
 * **Procédure de test**
 
+Le programme donnant l'ordre au robot d'ouvrir et de fermer ses pinces et lancés. En cas de succès, on procède une nouvelle fois à l'ouverture des pinces, puis à sa capacité à fermer ses pinces en cas de déclenchement du capteur sensoriel (détection de palet).
+
+***
 
 ### e. Repérer Palet
 
@@ -138,44 +181,69 @@ On observera le comportement du robot lors de l'exécution du programme et sa ca
 
 * **Contraintes**
 
+Le robot doit être capable de s'orienter vers le palet le plus proche, de la manière la plus efficace possible (tourner dans un sens ou dans l'autre afin d'être le plus efficace possible). 
 
 * **Dépendances**
 
-Afin de rechercher un palet, le robot doit être capable d'effectuer un 360° afin de couvrir une large zone de recherche. 
+Le test des sensors est nécessaire afin de pouvoir mesurer les distances, et ainsi repérer le palet le plus proche du robot. Le test de rotation est également utile, permettant au robot d'effectuer un 360° degré dans l'optique de localiser les éléments prêt de lui. 
 
 * **Procédure de test**
+
+Le robot est placé dans l'arène, ainsi qu'un palet. Le programme est lancé. L'opération est considérée comme un succès si le robot est capable de localiser le pavé, puis de s'orienter dans sa direction à la fin de son 360° degré, de préférence de la manière la plus efficace possible (si le palet est sur la gauche du robot à 10° par exemple, il est attendu qu'il tourne de ce côté-là plutôt que d'initier un 350° vers la droite).
+
+***
 
 ### f. Reconnaître Adversaire
 
 * **Identification**
 
+Reconnaître Adversaire
 
 * **Description**
 
+Permet de tester que le robot est capable de différencier un palet et un adversaire potentiel (autre robot).
+Le robot est mis en condition dans l'arène prévue pour la compétition.
+On observera le comportement du robot lors de l'exécution du programme et sa capacité à reconnaître et éviter le robot adverse. 
 
 * **Contraintes**
 
+Il est impossible de prévoir la trajectoire du robot adverse, ce qui complique le nombre de scénario a envisagé. 
 
 * **Dépendances**
 
+Nécessite le test des sensors, puisque la détection passe par le bon fonctionnement du Ultra Sonic Sensor. 
 
 * **Procédure de test**
+
+Le robot est posé face à un adversaire, parcourant une ligne droite. LE test est considéré comme réussi si le robot est capable de percevoir la distance à l'obstacle (robot adverse) diminuer plus rapidement que prévu, et ainsi réussir à l'éviter.
+
+***
 
 ### g. Repérer Cassure (mur)
 
 * **Identification**
 
+Repérer cassure
 
 * **Description**
+
+Permet de tester la capacité du robot à différencer un palet et un mur. 
+Le robot est mis en condition dans l'arène prévue pour la compétition.
 
 
 * **Contraintes**
 
 
+
 * **Dépendances**
 
 
+
 * **Procédure de test**
+
+
+
+***
 
 ### h. Accélération
 
@@ -193,6 +261,7 @@ Afin de rechercher un palet, le robot doit être capable d'effectuer un 360° af
 
 * **Procédure de test**
 
+***
 
 ### i. Homologation - Déplacement jusqu'à la zone adverse
 
@@ -217,6 +286,8 @@ Aucun test n'est à réaliser
 * **Procédure de test**
 
 Le robot est placé sur l’un des points de départ du terrain. Le programme lui est ensuite transmis, et nous considérons le test réussi lorsqu’il s’arrête dans l’en-but adverse, av
+
+***
 
 ### j. Homologation - Aller marquer 
 
