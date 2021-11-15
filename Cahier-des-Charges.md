@@ -39,9 +39,9 @@ L’objectif de ce projet est de développer un programme embarqué, dans un rob
 
 Ainsi, nous devons livrer le code source commenté du programme accompagné de différents livrables écrits :
 > * [Cahier des charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
-> * Plan de développement
-> * Plan de tests 
-> * Rapport final 
+> * [Plan de développement/Diagramme d'état](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
+> * [Plan de tests](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests-(**Page-en-construction,-revenez-plus-tard-!-**)) 
+> * [Rapport final/Documentation Interne](https://github.com/ChloeConrad/JarvisEV3/wiki/Documentation-interne-(**Page-en-construction,-revenez-plus-tard-**)) 
 
 La plateforme de rendu utilisée sera GitHub.
 
@@ -60,7 +60,7 @@ Vous pourrez retrouver les fonctionnalités plus détaillées sur le diagramme d
 
 En plus de la stratégie à établir et coder avant le tournoi, plusieurs documents sont à rendre sur le Wiki de notre GitHub aux dates indiquées ci-dessous :
 > * Semaine 3 : Cahier des charges
-> * Semaine 5 : plan de développement
+> * Semaine 5 : plan de développement/diagrammme d'état
 > * Semaine 10 : plan de tests
 > * Semaine 11 : Code source et documentation interne
 > * Semaine 12 : rapport final
@@ -90,7 +90,7 @@ Les quatre étudiants en charge du développement du projet auront à leur dispo
 
 En termes de matériel, les étudiants disposent d’un robot LEGO© Mindstorms EV3. Ce robot est déjà monté, et la façon dont il a été assemblé ne peut pas être modifiée (les éléments mécaniques sont deux roues et une pince). Il a été créé à partir du MINDSTORMS EV3 Core Set (45544).
 
-> * Le robot préassemblé est composé de ces éléments  :
+Le robot préassemblé est composé de ces éléments  :
 > * un capteur tactile, sans mesure d’intensité de pression
 > * un capteur à ultrasons, avec une portée théorique de 2,5m
 > * un capteur de couleurs et de lumières, différenciant 8 couleurs
