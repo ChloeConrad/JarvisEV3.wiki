@@ -10,10 +10,9 @@
   * [d. Ouvrir/Fermer pinces](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#d-ouvrirfermer-pinces)
   * [e. Repérer palet](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#e-rep%C3%A9rer-palet)
   * [f. Reconnaître adversaire](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#f-reconna%C3%AEtre-adversaire)
-  * [g. Repérer cassure](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#g-rep%C3%A9rer-cassure-mur)
-  * [h. Accélérations](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#h-acc%C3%A9l%C3%A9ration)
-  * [i. Homologation - Déplacement jusqu'à la zone adverse](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#i-homologation---d%C3%A9placement-jusqu%C3%A0-la-zone-adverse)
-  * [j. Homologation - Aller marquer](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#j-homologation---aller-marquer)
+  * [g. Accélérations](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#g-acc%C3%A9l%C3%A9ration)
+  * [h. Homologation - Déplacement jusqu'à la zone adverse](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#h-homologation---d%C3%A9placement-jusqu%C3%A0-la-zone-adverse)
+  * [i. Homologation - Aller marquer](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#i-homologation---aller-marquer)
   
 * [3. Description des tests d'intégration](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#3-description-des-tests-dint%C3%A9gration)
 * [4. Description des tests unitaires](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#4-description-des-tests-unitaires)
@@ -45,7 +44,6 @@ Tous les documents ayant servi à l'élaboration de ce plan de test, ainsi qu'à
 > * Ouvrir/Fermer pinces
 > * Repérer Palet
 > * Reconnaître Adversaire
-> * Repérer Cassure (mur)
 > * Accélérations
 > * Homologation - Déplacement jusqu'à la zone adverse
 > * Homologation - Aller marquer
@@ -183,6 +181,7 @@ On observera le comportement du robot lors de l'exécution du programme et sa ca
 * **Contraintes**
 
 Le robot doit être capable de s'orienter vers le palet le plus proche, de la manière la plus efficace possible (tourner dans un sens ou dans l'autre afin d'être le plus efficace possible). 
+Prêt des angles de l'arène, le robot peut détecter une cassure à cause d'un effet de "rebond" du capteur ultra sonique.
 
 * **Dépendances**
 
@@ -208,7 +207,7 @@ On observera le comportement du robot lors de l'exécution du programme et sa ca
 
 * **Contraintes**
 
-Il est impossible de prévoir la trajectoire du robot adverse, ce qui complique le nombre de scénario a envisagé. 
+Il est impossible de prévoir la trajectoire du robot adverse, ce qui complique le nombre de scénario à envisager. 
 
 * **Dépendances**
 
@@ -220,51 +219,31 @@ Le robot est posé face à un adversaire, parcourant une ligne droite. LE test e
 
 ***
 
-### g. Repérer Cassure (mur)
+### g. Accélération
 
 * **Identification**
 
-Repérer cassure
+Accélération
 
 * **Description**
 
-Permet de tester la capacité du robot à différencer un palet et un mur. 
-Le robot est mis en condition dans l'arène prévue pour la compétition.
-
+Test d'une accélération progressive du robot, lui permettant d'atteindre une vitesse de croisière nous semblant suffisament rapide sans provoquer de problème lors de l'exécution du programme.
 
 * **Contraintes**
 
-
-
-* **Dépendances**
-
-
-
-* **Procédure de test**
-
-
-
-***
-
-### h. Accélération
-
-* **Identification**
-
-
-* **Description**
-
-
-* **Contraintes**
-
+Nécessite de tester préalablement la vitesse maximale que le robot peut atteindre. 
 
 * **Dépendances**
 
+Le test de Se déplacer est nécessaire, ainsi que celui des Sensors afin de prévenir d'une colision. 
 
 * **Procédure de test**
 
+On demande au robot d'effectuer des traversés à plusieurs reprises, ainsi que certains manoeuvres simples, en modifiant les valeurs d'accélération jusqu'à obtenir une vitesse raisonablement élevé et fonctionnelle.
+
 ***
 
-### i. Homologation - Déplacement jusqu'à la zone adverse
+### h. Homologation - Déplacement jusqu'à la zone adverse
 
 * **Identification**
 
@@ -282,31 +261,37 @@ Le robot constitue une variable lors de l'exécution de ce test. En effet, les d
 
 * **Dépendances**
 
-Aucun test n'est à réaliser 
+Nécessite le bon fonctionnement de Se déplacer, ainsi que des Sensors.
 
 * **Procédure de test**
 
-Le robot est placé sur l’un des points de départ du terrain. Le programme lui est ensuite transmis, et nous considérons le test réussi lorsqu’il s’arrête dans l’en-but adverse, av
+Le robot est placé sur l’un des points de départ du terrain. Le programme lui est ensuite transmis, et nous considérons le test réussi lorsqu’il s’arrête dans l’en-but adverse, avant de percuter le mur.
 
 ***
 
-### j. Homologation - Aller marquer 
+### i. Homologation - Aller marquer 
 
 * **Identification**
 
+Aller marquer
 
 * **Description**
 
+Le robot doit être capable d'attraper un palet en face de lui, afin d'aller marquer dans l'en-but adverse. 
+Le robot est mis en condition dans l'arène prévue pour la compétition.
+Le test est réussi si le robot arrive à marquer.
 
 * **Contraintes**
 
+Afin d'être efficace, il est nécessaire de faire appel à du multitasking, afin de permettre au robot d'ouvrir et de fermer ses pinces tout en continuant à se déplacer jusqu'à l'en-but adverse, pour gagner en rapidité. 
 
 * **Dépendances**
 
+Nécessite le bon fonctionnement de Se déplacer, des capteurs (afin de savoir quand fermer ses pinces, mais aussi repérer l'en-but grâce à la ligne blanche) et d'ouvrir/Fermer pinces.
 
 * **Procédure de test**
 
-
+Le robot est placé en face du palet cible, dans l'en-but de son camp. Il doit ensuite être capable de récupérer le palet en face de lui, et d'aller marquer.
 
 
 
