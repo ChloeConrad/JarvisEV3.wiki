@@ -1,4 +1,4 @@
-#Sommaire
+# Sommaire
 * [1.Introduction](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet#1-introduction)
   * [a. Vue d'ensemble du projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet#a-vue-densemble-du-projet)
   * [b. Stratégie](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet#b-strat%C3%A9gie)
