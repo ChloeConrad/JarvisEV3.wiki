@@ -297,11 +297,9 @@ Le robot est placé en face du palet cible, dans l'en-but de son camp. Il doit e
 
 ## 3. Description des tests d'intégration
 
-Nous ne sommes pas en mesure de réaliser et de proposer de test d'intégration dans la mesure où nous apprenons la pertinence de ces tests en fin de projet.
+Aucun test d'intégration ne sera réaliser dans le cadre de ce projet.
+
 
 ## 4. Description des tests unitaires 
 
-Les tests unitaires concernant les tests des classes, fonctions et méthodes au fur et à mesure de la programmation du code, cela ne serait plus utile/réalisable d'en réaliser au moment où nous apprenons leur pertinence. 
-
-
-
+Les test unitaires, concernant les test des classes, fonctions et méthodes au fur et à mesure de la programmation du code, non pas été effectués durant le projet, et ne gagnerai rien à être réalisé en fin de projet. Ils ne seront donc pas présentés.
