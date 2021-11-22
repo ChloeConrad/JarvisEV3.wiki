@@ -40,8 +40,9 @@ Le rapport de projet sert à revenir sur l'ensemble de l'UE d'intelligence artif
 
 * **Préparation du tournoi**
 
-Nous sommes dans la poule B. 
+L'arbre du tournoi est le suivant :
 
+<img src="https://ibb.co/cw1Cq7n" width="500">
 
 
 * **Réflexions sur le classement**
