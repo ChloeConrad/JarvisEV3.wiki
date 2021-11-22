@@ -5,6 +5,6 @@ Sur la page principal du wiki de Jarvis. Vous trouverez ici l'ensemble des rense
 
   
 
-**** Voici le noble Jarvis dans son état naturel: ****
+***Voici le noble Jarvis dans son état naturel***
 <img src="https://i.ibb.co/WfTk6DV/1631786340153-6792.jpg" width="500">
 
