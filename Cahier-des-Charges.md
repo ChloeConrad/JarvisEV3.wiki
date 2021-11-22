@@ -41,7 +41,8 @@ Ainsi, nous devons livrer le code source commenté du programme accompagné de d
 > * [Cahier des charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
 > * [Plan de développement/Diagramme d'état](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
 > * [Plan de tests](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests) 
-> * [Rapport final/Documentation Interne](https://github.com/ChloeConrad/JarvisEV3/wiki/Documentation-interne-(**Page-en-construction,-revenez-plus-tard-**)) 
+> * [Documentation Interne](https://github.com/ChloeConrad/JarvisEV3/wiki/Documentation-interne-(**Page-en-construction,-revenez-plus-tard-**)) 
+> * [Rapport Final](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet)
 
 La plateforme de rendu utilisée sera GitHub.
 
