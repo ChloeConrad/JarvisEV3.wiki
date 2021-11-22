@@ -34,7 +34,7 @@ Tous les documents ayant servi à l'élaboration de ce plan de test, ainsi qu'à
 
 > * [Cahier des charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges) 
 > * [Diagramme d'états de Jarvis](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
-> * [Échéancier/Diagramme de Gantt](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier----Diagramme-de-Gantt)
+> * [Échéancier et Diagramme de Gantt](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier-et-Diagramme-de-Gantt)
 
 ### c. Liste des tests
 
