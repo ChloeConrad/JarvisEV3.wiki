@@ -1,4 +1,5 @@
 # Sommaire
+* [Diagramme](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d%27%C3%A9tats-de-Jarvis/#diagramme-)
 * [Légende](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#l%C3%A9gende-)
   * [Les transitions](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-transitions-)
   * [Les états](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#les-%C3%A9tats)
@@ -9,6 +10,8 @@
     * [Fonctions relatives à la pince](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctions-relatives-%C3%A0-la-pince-)
   * [Fonctionnalités de haut niveau](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#fonctionnalit%C3%A9s-de-haut-niveau-combinaison-de-fonctionnalit%C3%A9s-de-bas-niveau-)
   * [Gestion des erreurs :](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis#gestion-des-erreurs-)
+
+## Diagramme :
 
 <img src="https://i.ibb.co/5WWBVZk/unknown.png" width="800">
 
