@@ -39,10 +39,11 @@ L’objectif de ce projet est de développer un programme embarqué, dans un rob
 
 Ainsi, nous devons livrer le code source commenté du programme accompagné de différents livrables écrits :
 > * [Cahier des charges](https://github.com/ChloeConrad/JarvisEV3/wiki/Cahier-des-Charges/)
-> * [Plan de développement/Diagramme d'état](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
+> * [Diagramme d'état](https://github.com/ChloeConrad/JarvisEV3/wiki/Diagramme-d'%C3%A9tats-de-Jarvis)
 > * [Plan de tests](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests) 
 > * [Documentation Interne](https://github.com/ChloeConrad/JarvisEV3/wiki/Documentation-interne-(**Page-en-construction,-revenez-plus-tard-**)) 
 > * [Rapport Final](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet)
+> * [Echeancier et Diagramme de Gantt](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier-et-Diagramme-de-Gantt)
 
 La plateforme de rendu utilisée sera GitHub.
 
