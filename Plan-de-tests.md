@@ -24,7 +24,7 @@ Ce document sert à présenter et expliciter les tests utilisés afin d'attester
 
 ### a. Objectifs et méthodes
 
-Le programme Jarvis à pour objectif de guider notre robot dans le cadre d'une compétition de "football". Dans des matchs opposants deux robots, ceux-ci devront essayer de ramener le plus de palets dans les cages adverses dans la limite du temps impartit (5 min). 
+Le programme Jarvis a pour objectif de guider notre robot dans le cadre d'une compétition de "football". Dans des matchs opposants deux robots, ceux-ci devront essayer de ramener le plus de palets dans les cages adverses dans la limite du temps impartit (5 min). 
 
 Le programme doit donc être capable de se déplacer (avancer droit, se tourner), d'interagir avec son environnement (identifier les couleurs, attraper un palet) et de fonctionner dans le cadre du concours (aller marquer, éviter l'adversaire). 
 
@@ -71,7 +71,7 @@ Test des différents sensors du robot, lui permettant de récupérer des informa
 > * Ultra Sonic Sensor 
 
 Le robot sera testé directement en condition de match, c'est-à-dire dans l'arène du tournoi.
-Pour tester le capteur couleur, il suffira de déplacer le robot au-dessus des lignes de couleur tracé sur le terrain. 
+Pour tester le capteur couleur, il suffira de déplacer le robot au-dessus des lignes de couleur tracées sur le terrain. 
 Le capteur Ultra Sonic sera quant à lui tester en mesurant des distances (nécessite un mètre afin de pouvoir valider les observations du robot).
 Le Touch Sensor sera tout simplement déclenché manuellement. 
 
@@ -111,7 +111,7 @@ Afin de détecter la distance à laquelle s'arrêter, nous avons besoin que le U
 
 * **Procédure de test**
 
-Le robot est placé dans l'arène et une distance lui est donné. S'il arrive à la parcourir et à s'arrêter sans problème détecté, l'opération est réitérée en plaçant cette fois ci un obstacle devant lui. Cette fois, le robot doit être capable d'avancer jusqu'à se trouver à une distance raisonnable de l'obstacle et s'arrêter avant de le percuter. 
+Le robot est placé dans l'arène et une distance lui est donnée. S'il arrive à la parcourir et à s'arrêter sans problème détecté, l'opération est réitérée en plaçant cette fois-ci un obstacle devant lui. Cette fois, le robot doit être capable d'avancer jusqu'à se trouver à une distance raisonnable de l'obstacle et s'arrêter avant de le percuter. 
 
 ***
 
@@ -154,7 +154,7 @@ Le robot est mis en condition dans l'arène prévue pour la compétition.
 
 * **Contraintes**
 
-La capacité d'ouverture des pinces du robot est à prendre en compte. Une attention particulière est nécessité afin d'éviter de casser les pinces en les fermant/ouvrant trop fort.
+La capacité d'ouverture des pinces du robot est à prendre en compte. Une attention particulière est nécessitée afin d'éviter de casser les pinces en les fermant/ouvrant trop fort.
 
 * **Dépendances**
 
@@ -162,7 +162,7 @@ Le test des sensors est nécessaire avant celui-ci, dans l'optique où le Touch 
 
 * **Procédure de test**
 
-Le programme donnant l'ordre au robot d'ouvrir et de fermer ses pinces et lancés. En cas de succès, on procède une nouvelle fois à l'ouverture des pinces, puis à sa capacité à fermer ses pinces en cas de déclenchement du capteur sensoriel (détection de palet).
+Le programme donnant l'ordre au robot d'ouvrir et de fermer ses pinces est lancé. En cas de succès, on procède une nouvelle fois à l'ouverture des pinces, puis à sa capacité à fermer ses pinces en cas de déclenchement du capteur sensoriel (détection de palet).
 
 ***
 
@@ -185,11 +185,11 @@ Prêt des angles de l'arène, le robot peut détecter une cassure à cause d'un 
 
 * **Dépendances**
 
-Le test des sensors est nécessaire afin de pouvoir mesurer les distances, et ainsi repérer le palet le plus proche du robot. Le test de rotation est également utile, permettant au robot d'effectuer un 360° degré dans l'optique de localiser les éléments prêt de lui. 
+Le test des sensors est nécessaire afin de pouvoir mesurer les distances, et ainsi repérer le palet le plus proche du robot. Le test de rotation est également utile, permettant au robot d'effectuer un tour complet sur lui-même dans l'optique de localiser les éléments prêt de lui. 
 
 * **Procédure de test**
 
-Le robot est placé dans l'arène, ainsi qu'un palet. Le programme est lancé. L'opération est considérée comme un succès si le robot est capable de localiser le pavé, puis de s'orienter dans sa direction à la fin de son 360° degré, de préférence de la manière la plus efficace possible (si le palet est sur la gauche du robot à 10° par exemple, il est attendu qu'il tourne de ce côté-là plutôt que d'initier un 350° vers la droite).
+Le robot est placé dans l'arène, ainsi qu'un palet. Le programme est lancé. L'opération est considérée comme un succès si le robot est capable de localiser le pavé, puis de s'orienter dans sa direction à la fin de son 360 degrés, de préférence de la manière la plus efficace possible (si le palet est sur la gauche du robot à 10° par exemple, il est attendu qu'il tourne de ce côté-là plutôt que d'initier un 350° vers la droite).
 
 ***
 
@@ -207,7 +207,7 @@ On observera le comportement du robot lors de l'exécution du programme et sa ca
 
 * **Contraintes**
 
-Il est impossible de prévoir la trajectoire du robot adverse, ce qui complique le nombre de scénario à envisager. 
+Il est impossible de prévoir la trajectoire du robot adverse, ce qui complique le nombre de scénarios à envisager. 
 
 * **Dépendances**
 
@@ -227,7 +227,7 @@ Accélération
 
 * **Description**
 
-Test d'une accélération progressive du robot, lui permettant d'atteindre une vitesse de croisière nous semblant suffisament rapide sans provoquer de problème lors de l'exécution du programme.
+Test d'une accélération progressive du robot, lui permettant d'atteindre une vitesse de croisière nous semblant suffisamment rapide sans provoquer de problème lors de l'exécution du programme.
 
 * **Contraintes**
 
@@ -235,11 +235,11 @@ Nécessite de tester préalablement la vitesse maximale que le robot peut attein
 
 * **Dépendances**
 
-Le test de Se déplacer est nécessaire, ainsi que celui des Sensors afin de prévenir d'une colision. 
+Le test de Se déplacer est nécessaire, ainsi que celui des Sensors afin de prévenir d'une collision. 
 
 * **Procédure de test**
 
-On demande au robot d'effectuer des traversés à plusieurs reprises, ainsi que certains manoeuvres simples, en modifiant les valeurs d'accélération jusqu'à obtenir une vitesse raisonablement élevé et fonctionnelle.
+On demande au robot d'effectuer des traversés à plusieurs reprises, ainsi que certains manœuvres simples, en modifiant les valeurs d'accélération jusqu'à obtenir une vitesse raisonnablement élevé et fonctionnelle.
 
 ***
 
@@ -283,11 +283,11 @@ Le test est réussi si le robot arrive à marquer.
 
 * **Contraintes**
 
-Afin d'être efficace, il est nécessaire de faire appel à du multitasking, afin de permettre au robot d'ouvrir et de fermer ses pinces tout en continuant à se déplacer jusqu'à l'en-but adverse, pour gagner en rapidité. 
+Afin d'être efficace, il est nécessaire de faire appel à du multi-tasking, afin de permettre au robot d'ouvrir et de fermer ses pinces tout en continuant à se déplacer jusqu'à l'en-but adverse, pour gagner en rapidité. 
 
 * **Dépendances**
 
-Nécessite le bon fonctionnement de Se déplacer, des capteurs (afin de savoir quand fermer ses pinces, mais aussi repérer l'en-but grâce à la ligne blanche) et d'ouvrir/Fermer pinces.
+Nécessite le bon fonctionnement de Se déplacer, des capteurs (afin de savoir quand fermer ses pinces, mais aussi repérer l'en-but grâce à la ligne blanche) et d'ouvrir/fermer pinces.
 
 * **Procédure de test**
 
@@ -297,9 +297,9 @@ Le robot est placé en face du palet cible, dans l'en-but de son camp. Il doit e
 
 ## 3. Description des tests d'intégration
 
-Aucun test d'intégration ne sera réaliser dans le cadre de ce projet.
+Aucun test d'intégration n'a été réalisé dans le cadre de ce projet.
 
 
 ## 4. Description des tests unitaires 
 
-Les test unitaires, concernant les test des classes, fonctions et méthodes au fur et à mesure de la programmation du code, non pas été effectués durant le projet, et ne gagnerai rien à être réalisé en fin de projet. Ils ne seront donc pas présentés.
+Les tests unitaires, concernant les tests des classes, fonctions et méthodes au fur et à mesure de la programmation du code, n'ont pas été effectués durant le projet, et ne gagnerai rien à être réalisé en fin de projet. Ils ne seront donc pas présentés.
