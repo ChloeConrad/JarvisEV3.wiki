@@ -19,7 +19,7 @@ Sur la page principal du wiki de Jarvis. Vous trouverez ici l'ensemble des rense
 	- [Description des tests unitaires](https://github.com/ChloeConrad/JarvisEV3/wiki/Plan-de-tests#4-description-des-tests-unitaires)
 * [Rapport de Projet](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet)
 	- [Introduction](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet#1-introduction)
-	- <**En Construction**>
+	- [Pour aller plus loin](https://github.com/ChloeConrad/JarvisEV3/wiki/Rapport-de-Projet#2-pour-aller-plus-loin)
 * [Echeancier et Diagramme de Gantt](https://github.com/ChloeConrad/JarvisEV3/wiki/%C3%89ch%C3%A9ancier-et-Diagramme-de-Gantt)
 
 ***Voici le noble Jarvis dans son état naturel***
