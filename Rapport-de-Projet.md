@@ -26,17 +26,24 @@ La mise en place du projet s'est fait par la mise en place d'outils de communica
 
 * **Organisation**
 
-L'organisation du groupe a, de l'avis de chacun, laissé à désirer. Après discussion, il aurait été préférable de passer en revue les ressources et la bibliothèque Lejos, avant de nous lancer dans le codage. 
+L'organisation du groupe a, de l'avis de chacun, laissé à désirer. 
+Après discussion, il aurait été préférable de passer en revue les ressources et la bibliothèque Lejos, avant de nous lancer dans le codage. 
+
 En effet, certaines méthodes ont fini par se révéler présente dans les packages de base, nous faisant en dernier lieu perdre du temps.
 
 ***
 
 ### b. Stratégie
 
-Plusieurs stratégies ont émergés tour à tour lors du projet. Très vite, la décision a été prise de concevoir un robot qui serait capable de s'orienter et de repérer les palets de façon autonome, sans se servir des lignes de couleurs présentes sur le terrain. 
+Plusieurs stratégies ont émergés tour à tour lors du projet. 
+
+Très vite, la décision a été prise de concevoir un robot qui serait capable de s'orienter et de repérer les palets de façon autonome, sans se servir des lignes de couleurs présentes sur le terrain. 
+
 Plus tard, a été ajouté à cette stratégie la méthode "premier palet", qui permettait au robot d'aller marquer son premier but de façon planifié. Elle prenait en paramètre la position du robot et celle de son adversaire, de manière à diminuer les risque de collisions. Le trajet se voulait ample pour éviter de trop bouger les autres palets présents sur le terrain.
 Automatiser ce premier but permettait de gagner en rapidité, et donc de nous assurer théoriquement les 3 points associés au premier but.
+
 Vers la mi-octobre, en ayant appris l'existence d'une caméra pouvant repérer les palets et robots, nous avons concentré une partie de nos forces dans la création d'un programme censé nous assurer un avantage certain. 
+
 Toutefois, au vu des problèmes de connexion à la caméra, nous avons préféré miser notre stratégie finale pour le tournoi sans nous servir de cette dernière. Le code faisant appel à la caméra existe toujours cependant dans le rendu final. 
 
 ***
@@ -70,6 +77,7 @@ Toutefois, au vu des problèmes de connexion à la caméra, nous avons préfér�
 
 Une difficulté matérielle a été soulevée a de nombreuses reprises. Le robot avait parfois du mal à démarrer, s'éteindre, et nous avons été forcés de le rebooter à de nombreuses reprises. 
 Certaines pièces ont aussi dû être remplacées, comme la brique EV3. 
+
 Nous avons appris à faire avec ces petits inconvénients (apprenant à couper un programme depuis l'ordinateur, à remettre l'ouverture des pinces manuellement...).
 De plus, le capteur couleur de notre robot de fonctionner pas, ce qui nous a obligé à contourner le problème (impossibilité de détecter la ligne blanche de l'en but).
 
@@ -86,12 +94,14 @@ L'arbre du tournoi était le suivant :
 <img src="https://i.ibb.co/m0GXpMW/Poules-Mieux.png" width="500">
 
 La première manche du tournoi s'est déroulé de manière correcte : notre robot a été capable de deux palets durant le temps impartit, nous octroyant 4 points, malgré une défaite face à l'équipe 5.
+
 Toutefois, durant le laps de temps avec le deuxième match, une erreur de manipulation à conduit au débranchement du capteur du moteur des pinces de notre robot. Le problème ne fut résolu qu'après le deuxième match, ce qui nous conduit à ne marquer aucun point.
+
 Notre troisième et dernier match fut le plus performant, le robot parvenant à marquer deux palets, dont le premier de la partie, nous octroyant 5 points et notre première victoire.
 
 * **Réflexions sur le classement**
 
-Nous ne sommes malheureusement pas parvenu à sortir de notre poule, mais notre moyenne de 4 à 5 points marqués par match nous ont un peu rassuré quant à l'efficacité de notre programme. 
+Nous ne sommes malheureusement pas parvenu à sortir de notre poule, mais notre moyenne de 4 à 5 points marqués par match nous ont un peu rassuré quant à l'efficacité de notre programme. Au regard du comportement des robots adversaire, il aurait semblé judicieux de coder en dur plus que la récupération du premier palet, afin de nous assurer un maximum de points.
 
 ***
 
