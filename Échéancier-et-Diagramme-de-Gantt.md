@@ -5,7 +5,7 @@ Cette page contient notre échéancier et notre diagramme de Gantt pour l'ensemb
 
 <img src="https://i.ibb.co/xMP1ftz/Echeancier.png" width="500">
 
-### Image du Diagramme de Gantt
+### [Diagramme de Gantt](https://camo.githubusercontent.com/61210fa408692a1265feee527d0f73e0a3d84a23b3753d84b30e6a7a9e34dd6d/68747470733a2f2f692e6962622e636f2f4b4e35777277592f47616e74742d4469616772616d6d652e6a7067)
 
 <img src="https://i.ibb.co/KN5wrwY/Gantt-Diagramme.jpg" width="800">
 
