@@ -1,7 +1,7 @@
 Cette page contient notre échéancier et notre diagramme de Gantt pour l'ensemble du projet. 
 
 
-### Image de l'échéancier (premier jet)
+### [Echéancier](https://camo.githubusercontent.com/5cd47a8277f24459cc3443016b4fe6084fcc7ae3213cdb0d6b10c5a6be30f68a/68747470733a2f2f692e6962622e636f2f784d503166747a2f45636865616e636965722e706e67)
 
 <img src="https://i.ibb.co/xMP1ftz/Echeancier.png" width="500">
 
