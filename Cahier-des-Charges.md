@@ -114,7 +114,7 @@ Une documentation complète est disponible [ici](https://web.suffieldacademy.org
 
 ### c. Organisation
 
-Les quatres étudiants en charge sont Cheriti Yazid, Conrad Chloé, Pavlov Matvei et Szabo Rebecca. Ils sont supervisés par Damien Pellier.
+Les quatres étudiants en charge sont Cheriti Y, Conrad C, Pavlov M et Szabo R. Ils sont supervisés par Damien Pellier.
 
 
 
